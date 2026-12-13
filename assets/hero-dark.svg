@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="Fahmi Harun terminal banner">
+  <defs>
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="758" height="218" rx="12" />
+    </clipPath>
+    <clipPath id="mascot-clip">
+      <rect x="20" y="48" width="206" height="150" rx="8" />
+    </clipPath>
+    <linearGradient id="scan-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      .title {
+        font-size: 12px;
+        fill: #8b949e;
+      }
+      .ascii {
+        font-size: 13px;
+        fill: #e6edf3;
+      }
+      .term {
+        font-size: 13.5px;
+        fill: #e6edf3;
+      }
+      .status {
+        font-size: 13px;
+        fill: #8b949e;
+      }
+      .accent {
+        fill: #58a6ff;
+      }
+      .ok {
+        fill: #7ee787;
+      }
+      .muted {
+        fill: #8b949e;
+      }
+      .eyes-open {
+        animation: blinkOpen 5s step-end infinite;
+      }
+      .eyes-closed {
+        opacity: 0;
+        animation: blinkClosed 5s step-end infinite;
+      }
+      .scanline {
+        animation: scanMove 4.2s linear infinite;
+      }
+      .cursor {
+        animation: blinkCursor 1.1s step-end infinite;
+      }
+      .s1 { animation: statusPulse 4s ease-in-out 0s infinite; }
+      .s2 { animation: statusPulse 4s ease-in-out 1s infinite; }
+      .s3 { animation: statusPulse 4s ease-in-out 2s infinite; }
+      .s4 { animation: statusPulse 4s ease-in-out 3s infinite; }
+
+      @keyframes blinkOpen {
+        0%, 42%, 46%, 90%, 94%, 100% { opacity: 1; }
+        44%, 92% { opacity: 0; }
+      }
+      @keyframes blinkClosed {
+        0%, 42%, 46%, 90%, 94%, 100% { opacity: 0; }
+        44%, 92% { opacity: 1; }
+      }
+      @keyframes scanMove {
+        0% { transform: translateY(-16px); }
+        100% { transform: translateY(156px); }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 0.65; }
+        20%, 40% { opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .eyes-open { animation: none; opacity: 1; }
+        .eyes-closed { animation: none; opacity: 0; }
+        .scanline { animation: none; opacity: 0; }
+        .cursor { animation: none; opacity: 1; }
+        .s1, .s2, .s3, .s4 { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <rect x="1" y="1" width="758" height="218" rx="12" fill="#0d1117" />
+    <rect x="1" y="1" width="758" height="33" fill="#161b22" />
+    <line x1="1" y1="34" x2="759" y2="34" stroke="#30363d" stroke-width="1" />
+  </g>
+
+  <rect x="1" y="1" width="758" height="218" rx="12" fill="none" stroke="#30363d" stroke-width="1.5" />
+
+  <circle cx="22" cy="18" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="18" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="18" r="5.5" fill="#27c93f" />
+  <text x="380" y="22" text-anchor="middle" class="mono title">fahmi@riau: ~</text>
+
+  <rect x="20" y="48" width="206" height="150" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+
+  <g clip-path="url(#mascot-clip)">
+    <rect x="20" y="48" width="206" height="16" fill="url(#scan-grad)" class="scanline" />
+  </g>
+
+  <text x="57" y="76" xml:space="preserve" class="mono ascii">   .---------.   <tspan x="57" dy="17">  /  _     _  \  </tspan></text>
+  <text x="57" y="110" xml:space="preserve" class="mono ascii eyes-open"> | <tspan class="accent">=[</tspan><tspan class="ok">o</tspan><tspan class="accent">]===[</tspan><tspan class="ok">o</tspan><tspan class="accent">]=</tspan> | </text>
+  <text x="57" y="110" xml:space="preserve" class="mono ascii eyes-closed"> | <tspan class="accent">=[</tspan><tspan class="ok">-</tspan><tspan class="accent">]===[</tspan><tspan class="ok">-</tspan><tspan class="accent">]=</tspan> | </text>
+  <text x="57" y="127" xml:space="preserve" class="mono ascii"> |      ^      | <tspan x="57" dy="17"> |   \_____/   | </tspan><tspan x="57" dy="17">  \___________/  </tspan><tspan x="57" dy="17">  _|   <tspan class="accent">&lt;/&gt;</tspan>   |_  </tspan></text>
+
+  <text x="246" y="66" class="mono term"><tspan class="accent">$ whoami</tspan></text>
+  <text x="246" y="85" class="mono term">fahmi harun — computer engineering student &amp; teacher</text>
+  <text x="246" y="107" class="mono term"><tspan class="accent">$ location</tspan>  riau, indonesia</text>
+  <text x="246" y="127" class="mono term"><tspan class="accent">$ building</tspan>  school apps · open-source terminal tools</text>
+
+  <text x="246" y="158" class="mono status"><tspan class="s1"><tspan class="ok">[ok]</tspan> review diff</tspan><tspan dx="10" class="s2"><tspan class="ok">[ok]</tspan> run tests</tspan><tspan dx="10" class="s3"><tspan class="ok">[ok]</tspan> scan secrets</tspan><tspan dx="10" class="s4"><tspan class="ok">[ok]</tspan> ship</tspan></text>
+
+  <text x="246" y="188" xml:space="preserve" class="mono term"><tspan class="accent">fahmi@riau:~$</tspan> <tspan class="ok cursor">&#x2588;</tspan></text>
+</svg>
